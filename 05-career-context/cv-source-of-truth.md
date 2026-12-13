@@ -142,7 +142,8 @@ PowerPoint · AI generation and research platforms · Figma (in active developme
 
 - **CIM Level 7, Postgraduate Diploma in Professional Marketing** — *in progress*
   Oxford College of Marketing · Chartered Institute of Marketing
-- **BCS Advertising & Graphic Design** — 2003
+- **Bachelor of Applied Arts, Advertising Department** — May 2003 *(exact title per the Helwan certificate, verified 13 Dec 2026; the old "BCS Advertising & Graphic Design" was wrong)*. Five years including a preparatory year, 1998 to 2003. 72.19%, general estimate "Good", graduation project "Very Good"
+  Coursework relevant to design for health and care: Colour Systems for Way Finding, Sign Systems Design, Colour Psychology, Introduction to Psychology, Environmental Studies
   Faculty of Applied Art · Helwan University · Cairo, Egypt
 
 ## Languages

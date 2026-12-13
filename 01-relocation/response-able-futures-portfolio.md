@@ -76,7 +76,11 @@ system. Use both facts; they replace the `[CONFIRM: grade range]` placeholder.
 questions and critique only. Time-frame question sent to info@response-able-futures.eu
 (draft in Gmail, 27 Oct).
 
-**IELTS:** planned for Nov/Dec. Book a date no later than mid-December.
+**Documents checked 13 Dec 2026:**
+- ✅ **IELTS Academic, 5 Dec 2026: 7.0 overall** (L 8.5, R 6.0, W 6.5, S 7.5). Passes 6.5 with none below 5.5.
+- ✅ **Degree certificate** in English: Bachelor of Applied Arts, Advertising Department, Helwan, May 2003, 72.19%. Issued 2023, signed and stamped.
+- ⚠️ **Transcript** in English, signed and stamped, but the scan needs redoing: pages 2 and 3 are sideways and overlap, and the file is 5.7 MB. Rescan as one upright PDF before upload.
+- ⚠️ **Name:** documents read SARA HUSSEIN RADWAN ABOUELELLA. Use exactly the passport name in the portal.
 
 ## A. Ranked shortlist
 

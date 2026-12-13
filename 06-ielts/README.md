@@ -8,6 +8,17 @@ Owned by the **IELTS session**. It does **not** edit anything in `01-relocation/
 sessions already write there. Progress is reported back and the scholarships session records
 it in `pipeline-scholarships.md`.
 
+## ✅ RESULT, 5 December 2026: IELTS Academic, overall 7.0 (CEFR C1)
+
+| Listening | Reading | Writing | Speaking | Overall |
+|---|---|---|---|---|
+| 8.5 | 6.0 | 6.5 | 7.5 | **7.0** |
+
+Clears every requirement on file: Response_Able Futures (6.5, none below 5.5), Sweden (6.5,
+none below 5.5), and the 7.0 aim. Valid until about December 2028. **This folder can go
+quiet.** Reading at 6.0 is the lowest band; only a programme asking 6.5 per section would
+block it.
+
 ## The requirement
 
 | | |
