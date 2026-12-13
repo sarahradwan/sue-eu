@@ -497,6 +497,16 @@ eligibility is built *around* work experience rather than in spite of it.
 | Fit | 22 years, director level, multidisciplinary team leadership, government/institutional clients, ministerial stakeholders. The "leadership potential" criterion most applicants strain to evidence is her actual CV. |
 | **Status** | **QUALIFIED — the top lead in Route B.** Nationality gate cleared, no age cap, work experience is the qualifying criterion, and the document burden is the lightest on the list. Remaining unknowns are the mid-November programme list and whether a design/brand/marketing programme sits on it. |
 
+**🆕 13 Dec 2026: SI prerequisite in progress. Sara has applied to Linnaeus University via
+universityadmissions.se:** MFA Innovation through Business, Engineering and Design,
+specialisation Design (Växjö). Application number on her portfolio cover. Portfolio prepared
+outside this vault: max **12 pages, A4 landscape**, cover counts as one; Linnaeus scores
+creative approach, visualisation skills, a variety of design *and art* approaches, and asks for
+the degree project. **Deadlines: application 15 Jan 2027; confirm the portfolio upload date on
+the LNU page** (Swedish portfolio programmes often close 15 Jan, other documents 1 Feb).
+**This is a separate portfolio from Response_Able Futures**, which is 6 pages / 3 projects with
+a health-and-care brief.
+
 #### 2. Erasmus Mundus Joint Masters — EU-wide
 
 | Field | Detail |

@@ -228,6 +228,30 @@ ran **one week** and reached **all Dubai Municipality staff**.
 whether those setups were part of her campaign or part of the launch event** before reusing
 that phrase.
 
+### 🆕 Projects named in Sara's Linnaeus portfolio (13 Dec 2026), not previously in the vault
+
+Titles and roles as they appear in her file. **Do not expand without her.**
+
+- **Saeed, Dubai Municipality AI spokesperson (WeDo team).** She created the first version of
+  the character with AI tools, handled client communication and prepared the presentations. A
+  colleague continued the character development.
+- **Social Dar:** "Creative Director and Marketing Manager", **August 2021 to June 2024**. Must
+  match Hadeer's reference letter exactly.
+- **Personal art practice.** Series not yet named.
+- **Haitham Hedayah website** (haithamhedayah.com): bilingual English/Arabic site for a Cairo
+  ceramic artist. Her exact role (design, build, content) still to confirm.
+- **Graduation project, 2003: Matḥaf Darweesh museum identity.** Custom Arabic logotype and a
+  handcrafted ceramic souvenir survive. Graded Very Good.
+- **FDF, four films:** art director. Year and brief still to confirm. Her only motion work.
+- **Act Air:** naming, three identity directions, social strategy, launch video, investor brand
+  magazine, creative direction for **LEAP 2022, Riyadh**. Built on Japanese ASKA3D technology;
+  brand active in the Saudi market.
+- **Helwan University is now Capital University** (per her file).
+
+⚠️ **RTA conflict to resolve.** Her Linnaeus file calls the RTA project **"أنت أولى", a two-day
+*employee* event**. The Response_Able pages frame it as a public event with outside
+visitors. If it was internal, pages 3 and 4 of the Response_Able portfolio must be rewritten.
+
 ## Gaps to be honest about (EU context)
 
 - No EU work experience or EU right to work — the sponsorship/scholarship question is
