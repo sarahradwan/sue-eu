@@ -520,6 +520,15 @@ Verdict: eligible on paper, weak fit, not recommended against current deadlines.
 - Erasmus Mundus scholarship applicants may apply to up to three programmes per year, so
   applying would not block Response_Able. The cost is her time, not eligibility.
 
+**🆕 21 Dec 2026: three more Erasmus Mundus programmes screened (secondary sources, verify).**
+Erasmus Mundus scholarships: max three programmes per year. Response_Able Futures is one.
+
+| Programme | Deadline | Key requirement | Fit | Verdict |
+|---|---|---|---|---|
+| **DIGICREA**, Digital Creativity Art & Science | **~17 Feb 2027** (secondary; 2026 was 16 Feb) | Bachelor 180 ECTS · portfolio of **5 works, none older than 5 years** · 2 recommendation letters · English B2+ · ~7% acceptance | Strong: digital and AI creative practice (Saeed, AI in production), brand, experience | ✅ **Apply.** Second slot. No January collision |
+| **CLMCE**, Children's Literature, Media & Cultural Entrepreneurship (Glasgow-led) | **22 Jan 2027, 13:00 UK** | UK 2:1 equivalent in arts/humanities/media/education. Her 72.19% likely clears (Edinburgh maps Egypt 2:1 to ~70%; Glasgow figure not found) | Real: 100+ curriculum books KG1 to Grade 12, children's book covers 2007, workshops with children, co-founded a studio | ⚠️ **Conditional third slot**: only if Linnaeus and Response_Able are done by ~10 Jan, and Glasgow confirms the grade |
+| **Mundus Journalism**, Media and Globalisation | **10 Jan 2027** | Relevant bachelor · journalistic experience · academic + employer references | Weak: she designs media, she does not report it. Research-heavy social science | ❌ **Skip** |
+
 #### 2. Erasmus Mundus Joint Masters — EU-wide
 
 | Field | Detail |
