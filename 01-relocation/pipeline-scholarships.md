@@ -529,6 +529,13 @@ Erasmus Mundus scholarships: max three programmes per year. Response_Able Future
 | **CLMCE**, Children's Literature, Media & Cultural Entrepreneurship (Glasgow-led) | **22 Jan 2027, 13:00 UK** | UK 2:1 equivalent in arts/humanities/media/education. Her 72.19% likely clears (Edinburgh maps Egypt 2:1 to ~70%; Glasgow figure not found) | Real: 100+ curriculum books KG1 to Grade 12, children's book covers 2007, workshops with children, co-founded a studio | ⚠️ **Conditional third slot**: only if Linnaeus and Response_Able are done by ~10 Jan, and Glasgow confirms the grade |
 | **Mundus Journalism**, Media and Globalisation | **10 Jan 2027** | Relevant bachelor · journalistic experience · academic + employer references | Weak: she designs media, she does not report it. Research-heavy social science | ❌ **Skip** |
 
+**🆕 21 Dec 2026: Sara's fallback if no scholarship comes through.** In her words: a low-fee EU
+university (around **€1,200/year**) that takes non-EU students, **plus a blocked account she
+funds herself.** **Status: NOT OPEN under the money rule in CLAUDE.md until she confirms the
+blocked-account sum is actually in an account.** Fees are not the obstacle: Austria ~€1,453/yr,
+Germany ~€0 at most public universities. The obstacle is the proof of funds: **~€13,100
+Germany, €15,701 Austria, €12,700 Belgium (LUCA)**. Asked her how much is in the account now.
+
 #### 2. Erasmus Mundus Joint Masters — EU-wide
 
 | Field | Detail |
