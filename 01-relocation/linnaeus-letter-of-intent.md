@@ -2,7 +2,7 @@
 
 **Programme:** MFA Innovation through Business, Engineering and Design, specialisation Design (LNU-F3622)
 **Deadline:** 15 Jan 2027
-**Status:** draft 1, 21 Dec 2026. Built only from facts already in the vault. Brackets mark what only Sara can supply.
+**Status:** draft 2, 21 Dec 2026 (paragraphs 1 and 2 rewritten in plainer English). Built only from facts already in the vault. Brackets mark what only Sara can supply.
 
 ## Before using this
 
@@ -17,9 +17,9 @@
 
 Dear Admissions Committee,
 
-For twenty-two years I have worked in the space between a business problem and the people who have to live with the answer. That is what brings me to this programme. I want to do that work with a method, and with engineers and business students in the same room, instead of finding my way to it one project at a time.
+I am a designer and creative director with 22 years of experience. In most of my projects, design was only one part of the problem. The client also had a business goal, and often a new technology that people did not understand yet. I want to learn how to work on all three together, with engineers and business people from the start. That is why I am applying to this programme.
 
-Most of my career has been public and institutional work in Egypt, Qatar and the UAE. I led the team that built the visual and typographic system for the UAE national curriculum: over 100 books, five subjects, three scripts. I redesigned a national newspaper and ran its design team. Later I co-founded a creative studio in Dubai, where I pitched, ran the business side and directed the work.
+I have worked in Egypt, Qatar and the UAE, mostly for governments, ministries and large institutions. I led the design team for the UAE national school curriculum: more than 100 books in five subjects and three languages. I was head of creative at a national newspaper, where I led its full redesign. In 2021 I co-founded a creative studio in Dubai. There I did the design work and also ran the business side: finding clients, pitching and presenting.
 
 Two projects from the studio years shaped the question I want to study. For Act Air, a hologram technology company, I built the brand and the investor story. The technology was real but hard to explain, and my job was to make people understand it well enough to fund it. For Dubai's Roads and Transport Authority I conceived a two-day experience with six bilingual activations, from the first concept to directing it on site. Both times the design decisions were also business and engineering decisions. I made them with instinct and experience. I would like to make them with evidence.
 
