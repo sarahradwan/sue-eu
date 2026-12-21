@@ -50,3 +50,10 @@ Owner in brackets. Tick as done. Deadlines from official pages where marked ✅,
 - [ ] **[Claude]** Confirm the DIGICREA deadline on its official site; shortlist 5 works from the last 5 years
 - [ ] **[Sara]** SI scholarship: prepare proof of 3,000+ work hours and leadership from **past** employers (Social Dar, Ibtikar contract, CPI). A WeDo certificate would expose the plan
 - [ ] **[Claude]** Watch for the SI round opening in February
+
+## Plan B (only if every scholarship says no)
+
+- [ ] **[Sara]** Tell Claude how much is actually in your account
+- [ ] **[Claude]** Then: shortlist English-taught design master's in Germany, Oct 2027 start, with exact deadlines
+- [ ] **[Sara]** By ~June 2027: blocked account (~€13,100) funded, if Germany goes ahead
+- [ ] **[Claude]** Autumn 2027: Austria for Oct 2028, start document legalisation early

@@ -529,6 +529,17 @@ Erasmus Mundus scholarships: max three programmes per year. Response_Able Future
 | **CLMCE**, Children's Literature, Media & Cultural Entrepreneurship (Glasgow-led) | **22 Jan 2027, 13:00 UK** | UK 2:1 equivalent in arts/humanities/media/education. Her 72.19% likely clears (Edinburgh maps Egypt 2:1 to ~70%; Glasgow figure not found) | Real: 100+ curriculum books KG1 to Grade 12, children's book covers 2007, workshops with children, co-founded a studio | ⚠️ **Conditional third slot**: only if Linnaeus and Response_Able are done by ~10 Jan, and Glasgow confirms the grade |
 | **Mundus Journalism**, Media and Globalisation | **10 Jan 2027** | Relevant bachelor · journalistic experience · academic + employer references | Weak: she designs media, she does not report it. Research-heavy social science | ❌ **Skip** |
 
+### 🅱️ PLAN B, decided by Sara 21 Dec 2026: low-fee study, self-funded, if every scholarship says no
+
+| Country | Intake | Why that intake | Gate |
+|---|---|---|---|
+| **Germany** | **Oct 2027** | Deadlines (Feb to July) fall **after** scholarship results (March/April), so it works as a true fallback | Blocked account ~€13,100 actually in the bank by ~June 2027 |
+| **Austria** | **Oct 2028** | 2027 windows close in January, **before** any scholarship result. Cannot be a fallback for 2027 | €15,701 proven; start document legalisation early |
+
+**The money rule still governs.** Plan B is recorded, not opened: no applications or fees until Sara
+confirms the sum is in an account. Next step: Claude builds a shortlist of English-taught design
+master's in Germany with exact deadlines once she gives the number.
+
 **🆕 21 Dec 2026: Sara's fallback if no scholarship comes through.** In her words: a low-fee EU
 university (around **€1,200/year**) that takes non-EU students, **plus a blocked account she
 funds herself.** **Status: NOT OPEN under the money rule in CLAUDE.md until she confirms the
