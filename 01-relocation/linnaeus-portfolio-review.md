@@ -15,3 +15,9 @@ because Linnaeus scores "a variety of design and art approaches" and art current
 
 ## Resolved by this file
 - RTA was an internal career fair for employees (p4). Response_Able pages 3 and 4 need rewording to match.
+
+## Fixed 21 Dec 2026 (IDML returned to Sara, not committed: it carries her contact email)
+- p8: both RTA photos removed, frames left empty for calligraphy/pattern and personal art.
+- p8: RTA highlight box replaced with heading "CALLIGRAPHY, PATTERN AND PERSONAL ART" and a bracketed placeholder for her text; caption placeholders.
+- p7: "WE-DO" changed to "WE DO" twice, matching the credit lines.
+- Not touched, waiting on Sara: "300+ books", the FDF / MoFA client name, the films credit.
