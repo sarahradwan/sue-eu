@@ -6,6 +6,29 @@ Prepared 27 October 2026. Private. Never publish any of this, including on sarah
 
 ---
 
+## ✅ Read directly from the official page, 21 Dec 2026 (supersedes ⚠️ lines in section 0)
+
+- **Deadline 20 Jan 2027 confirmed.** 12 Erasmus+ scholarships. Tuition is waived for scholarship
+  holders; the scholarship is meant to cover travel, visa, installation and rent.
+- **Self-funded is closed under the money rule:** €5,000/year tuition plus a blocked account of
+  about **€12,700** for non-EU students.
+- **Portfolio:** max 6 pages, max 3 projects, screen resolution, max 15 MB. Show process
+  (research, prototyping, testing, concept visualisation) and execution. **Each project needs a
+  short brief of max 500 characters, and must say whether it was student or industry work.**
+  Video links allowed, only to the specific video.
+- **Poster topic: respond to the DW video "Women in medicine: Between historical stigma and
+  excellence".** One page, any size, screen resolution, max 15 MB. Analyse it from your own
+  region and perspective, propose a design response, text integrated in the poster. **Any AI
+  imagery must be credited on the poster.**
+- **Reflection:** 500 words max, "a moment in the last year", pasted in the portal. "Do not use AI."
+- **Also required:** passport-style ID in English, a recent headshot (jpg), **proof of current
+  residence** less than 12 months old. ⛔ Use a utility bill or tenancy contract, **never an
+  employer certificate from WeDo.**
+- **Graduation cut-off is 31 Aug 2027.** The 2026 date in section 0 was the old cycle.
+- **Selection, in order:** academic results; design skills (portfolio and poster); motivation
+  and career goals; English. **Up to 60 interviewed**, 15 to 20 min online. Cohort of 21 to 30.
+- Non-design applicants considered with "existing design research skills".
+
 ## 0. Verified requirements
 
 **Read this first: this is a Design and *Health_Care* master's.** Not a general
