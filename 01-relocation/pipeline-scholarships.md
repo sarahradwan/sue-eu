@@ -535,6 +535,12 @@ funds herself.** **Status: NOT OPEN under the money rule in CLAUDE.md until she 
 blocked-account sum is actually in an account.** Fees are not the obstacle: Austria ~€1,453/yr,
 Germany ~€0 at most public universities. The obstacle is the proof of funds: **~€13,100
 Germany, €15,701 Austria, €12,700 Belgium (LUCA)**. Asked her how much is in the account now.
+Rough timing for an autumn 2027 start (secondary sources, 21 Dec): **Germany** semester starts
+October; universities via uni-assist mostly close **15 July**, many earlier (31 May, some Feb/Mar);
+submit to uni-assist ~8 weeks early; art and design schools set their own portfolio windows,
+often spring. **Austria** starts 1 October; **Angewandte Vienna 7 to 21 Jan 2027**; non-EU
+windows mostly Nov to early Jan; plus the legalisation chain (months). Austria for 2027 is
+effectively closed by the January crunch; Germany's spring window leaves time to confirm the money first.
 
 #### 2. Erasmus Mundus Joint Masters — EU-wide
 
