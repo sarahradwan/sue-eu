@@ -534,7 +534,7 @@ Erasmus Mundus scholarships: max three programmes per year. Response_Able Future
 | Country | Intake | Why that intake | Gate |
 |---|---|---|---|
 | **Germany** | **Oct 2027** | Deadlines (Feb to July) fall **after** scholarship results (March/April), so it works as a true fallback | Blocked account ~€13,100 actually in the bank by ~June 2027 |
-| **Austria** | **Oct 2028** | 2027 windows close in January, **before** any scholarship result. Cannot be a fallback for 2027 | €15,701 proven; start document legalisation early |
+| **Austria** | **Oct 2028** (2027 only via WU Vienna round 3, **8 Mar 2027**) | Art and design schools close in January, **before** any scholarship result. WU Vienna MSc Marketing has a March round, still mostly before results, and its business/economics ECTS prerequisite is unresolved. No Austrian scholarship she qualifies for: OeAD Ernst Mach is age 35 max and not for full degrees | €15,701 proven; start document legalisation early |
 
 **The money rule still governs.** Plan B is recorded, not opened: no applications or fees until Sara
 confirms the sum is in an account. Next step: Claude builds a shortlist of English-taught design
