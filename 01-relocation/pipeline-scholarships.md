@@ -507,6 +507,19 @@ the LNU page** (Swedish portfolio programmes often close 15 Jan, other documents
 **This is a separate portfolio from Response_Able Futures**, which is 6 pages / 3 projects with
 a health-and-care brief.
 
+**🆕 21 Dec 2026: Europubhealth+ (Erasmus Mundus, European Master in Public Health) screened.
+Verdict: eligible on paper, weak fit, not recommended against current deadlines.**
+- Eligible: any bachelor's of 180 ECTS (official site). IELTS 7.0 with Reading 6.0 meets the
+  strictest tier found (6.5 overall, 6.0 each), with no margin on Reading.
+- **Scholarship deadline 8 January 2027**, 1 pm CET. Self-funded round 24 March (irrelevant:
+  money rule).
+- Against: a public health programme (epidemiology, biostatistics, health policy). Strong
+  applicants bring health, clinical or social-science degrees. Her case would rest on health
+  communication alone, and it competes for the same three weeks as Linnaeus (15 Jan) and
+  Response_Able Futures (20 Jan), both better fits.
+- Erasmus Mundus scholarship applicants may apply to up to three programmes per year, so
+  applying would not block Response_Able. The cost is her time, not eligibility.
+
 #### 2. Erasmus Mundus Joint Masters — EU-wide
 
 | Field | Detail |
