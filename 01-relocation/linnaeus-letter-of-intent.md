@@ -21,7 +21,7 @@ I am a designer and creative director with 22 years of experience. In most of my
 
 I have worked in Egypt, Qatar and the UAE, mostly for governments, ministries and large institutions. I led the design team for the UAE national school curriculum: more than 100 books in five subjects and three languages. I was head of creative at a national newspaper, where I led its full redesign. In 2021 I co-founded a creative studio in Dubai. There I did the design work and also ran the business side: finding clients, pitching and presenting.
 
-Two projects from the studio years shaped the question I want to study. For Act Air, a hologram technology company, I built the brand and the investor story. The technology was real but hard to explain, and my job was to make people understand it well enough to fund it. For Dubai's Roads and Transport Authority I conceived a two-day experience with six bilingual activations, from the first concept to directing it on site. Both times the design decisions were also business and engineering decisions. I made them with instinct and experience. I would like to make them with evidence.
+Two projects from the studio years shaped the question I want to study. For Act Air, a hologram technology company, I built the brand and the investor story. The technology was real but hard to explain, and my job was to make people understand it well enough to fund it. For Dubai's Roads and Transport Authority I conceived a two-day internal career fair for its employees, with six bilingual activations, from the first concept to directing it on site. Both times the design decisions were also business and engineering decisions. I made them with instinct and experience. I would like to make them with evidence.
 
 [YOUR DEFINITION OF DESIGN, 3 to 5 sentences, in your own words. Prompts if useful: What did the curriculum teach you about designing for people you never meet? What does design do that the engineer and the business owner cannot do alone?]
 
@@ -51,4 +51,4 @@ Sara Radwan
 
 **Kept out on purpose:** WeDo by name (not needed, and keeps the employer out of it); personal or family history (Sara's call, not mine).
 
-**One wording to check:** "the RTA experience" is described neutrally because it is still open whether the audience was staff or public.
+**RTA audience resolved 21 Dec 2026:** her Linnaeus portfolio page 4 states it was an internal career fair for employees. Letter updated to match.
