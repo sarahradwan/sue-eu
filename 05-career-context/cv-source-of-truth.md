@@ -242,7 +242,7 @@ Titles and roles as they appear in her file. **Do not expand without her.**
   ceramic artist. Her exact role (design, build, content) still to confirm.
 - **Graduation project, 2003: Matḥaf Darweesh museum identity.** Custom Arabic logotype and a
   handcrafted ceramic souvenir survive. Graded Very Good.
-- **FDF, four films:** art director. Year and brief still to confirm. Her only motion work.
+- **FDF, four films:** art director. Client is the Family Development Foundation, not MoFA (Sara, 22 Dec 2026; MoFA pairs with UAE Aid Agency). Year and brief still to confirm. Her only motion work.
 - **Act Air:** naming, three identity directions, social strategy, launch video, investor brand
   magazine, creative direction for **LEAP 2022, Riyadh**. Built on Japanese ASKA3D technology;
   brand active in the Saudi market.

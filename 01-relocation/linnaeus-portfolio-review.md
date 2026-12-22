@@ -9,7 +9,7 @@ because Linnaeus scores "a variety of design and art approaches" and art current
 
 ## Facts to check
 - p8 "300+ books and publications" vs vault "100+ books" (curriculum). Which is right, and what is it counting?
-- p8 "UAE Ministry of Foreign Affairs (formerly the Family Development Foundation)": FDF is not MoFA. Check client name.
+- p8 films client: FIXED 22 Dec. Sara confirmed FDF is separate; MoFA goes with UAE Aid (p9). Now reads "four films for the Family Development Foundation".
 - p8 credit puts the four films at WeDo. Confirm.
 - Spelling of employer varies: "WE-DO", "WE DO". Pick one.
 
