@@ -32,3 +32,8 @@ kickers (DM Sans SemiBold, wide tracking), key phrase in terracotta italic.
 - Swatches recoloured: red BB3D2A to terracotta, cream, black, grey lines warmed.
 - Not rendered here (no InDesign). Sara to check for overset text and missing fonts.
 - "300+ books and publications" matches the website's own stat, so p8 is consistent with the site.
+
+## 22 Dec 2026, round 2
+- Cream page background added (master pages and cover). Stat band p8 and question box p7 moved to sand so they stay visible.
+- p2 Act Air: Sara's new text, edited for typos and plain English. Challenge now opens with Covid; approach explains the name ("acts in the air").
+- Open: what was the Covid need? The challenge text still doesn't name it.
