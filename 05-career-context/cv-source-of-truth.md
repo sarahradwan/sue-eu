@@ -276,4 +276,4 @@ visitors. If it was internal, pages 3 and 4 of the Response_Able portfolio must 
 Mentors the designers on her teams: at Al Arab newspaper (head of creative) and in her current role. No headcount or named outcomes yet.
 
 ## 🆕 22 Dec 2026: FDF films identified
-"Mafnoud" (مفنود), Emirati crafts short-film series for the Family Development Foundation. Four films: Sadu, Talli, pottery, fishing nets; 30–55 s each. Core idea: elders in the UAE still have much to give. Sara: art director. Final films on YouTube (link in Linnaeus portfolio). Year, exact scope and AI use in storyboards still to confirm.
+"Mafnoud" (مفنود), Emirati crafts short-film series for the Family Development Foundation. Four films: Sadu, Talli, pottery, fishing nets; 30–55 s each. Core idea: elders in the UAE still have much to give. 2026, at WeDo. Sara (confirmed 22 Dec): art direction; helped the director with storyboards; talent (model) selection; location management; full project management. Storyboard frames AI-generated (credited on the portfolio page). Final film: youtube.com/watch?v=zhZA5tm1N3g.

@@ -43,3 +43,4 @@ kickers (DM Sans SemiBold, wide tracking), key phrase in terracotta italic.
 - Studio leadership and mentoring moved to the letter of intent.
 - Open: year; Sara's exact role on Mafnoud; were the storyboard frames AI-generated (credit if so); WE DO credit line.
 - Note: every other hyperlink in the IDML has no destination attached ("n"). Check the Hyperlinks panel before export.
+- p8 updated 22 Dec: 2026, 'Art Director and Project Manager', role line, AI credit for storyboard frames added to the credit line.
