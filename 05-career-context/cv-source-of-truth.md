@@ -271,3 +271,6 @@ visitors. If it was internal, pages 3 and 4 of the Response_Able portfolio must 
     is: "I direct motion, I don't build it, and the hands-on side is what I'm developing."**
 - Portfolio is MENA-institutional heavy; EU recruiters may not recognise the client names.
   Case studies need to translate scale and complexity, not rely on brand recognition.
+
+## 🆕 22 Dec 2026, Sara: mentoring
+Mentors the designers on her teams: at Al Arab newspaper (head of creative) and in her current role. No headcount or named outcomes yet.

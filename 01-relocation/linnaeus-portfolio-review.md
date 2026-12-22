@@ -37,3 +37,4 @@ kickers (DM Sans SemiBold, wide tracking), key phrase in terracotta italic.
 - Cream page background added (master pages and cover). Stat band p8 and question box p7 moved to sand so they stay visible.
 - p2 Act Air: Sara's new text, edited for typos and plain English. Challenge now opens with Covid; approach explains the name ("acts in the air").
 - Open: what was the Covid need? The challenge text still doesn't name it.
+- p8 reworked to "Personal practice and leadership" (Sara's choice): Social Dar cut to one paragraph, mentoring added, third stat now "4 films art directed". "Social Dar case study" link button kept.
