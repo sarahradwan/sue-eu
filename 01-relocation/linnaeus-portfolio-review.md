@@ -39,7 +39,7 @@ kickers (DM Sans SemiBold, wide tracking), key phrase in terracotta italic.
 - Open: what was the Covid need? The challenge text still doesn't name it.
 - p8 reworked to "Personal practice and leadership" (Sara's choice): Social Dar cut to one paragraph, mentoring added, third stat now "4 films art directed". "Social Dar case study" link button kept.
 - p8 rebuilt 22 Dec as a film project (Sara's choice): "05 / ART DIRECTION FOR FILM", Mafnoud, Emirati crafts film series for the Family Development Foundation. Four films (Sadu, Talli, pottery, fishing nets), 30–55 s each, storyboards with shot, sound and light. Source: Sara's storyboard PDFs. Images: Sadu scene 6 frame and the closing logo frame.
-- "Watch the films" button now points to youtube.com/watch?v=p87mLxWNrco (playlist id in Sara's link looked cut off). Calligraphy button removed.
+- "Watch the films" button now points to youtube.com/watch?v=zhZA5tm1N3g (Sara, 22 Dec). Calligraphy button removed.
 - Studio leadership and mentoring moved to the letter of intent.
 - Open: year; Sara's exact role on Mafnoud; were the storyboard frames AI-generated (credit if so); WE DO credit line.
 - Note: every other hyperlink in the IDML has no destination attached ("n"). Check the Hyperlinks panel before export.
