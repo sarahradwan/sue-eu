@@ -45,3 +45,4 @@ kickers (DM Sans SemiBold, wide tracking), key phrase in terracotta italic.
 - Note: every other hyperlink in the IDML has no destination attached ("n"). Check the Hyperlinks panel before export.
 - p8 updated 22 Dec: 2026, 'Art Director and Project Manager', role line, AI credit for storyboard frames added to the credit line.
 - 22 Dec, Sara's v1 reviewed: images placed, stats retitled, THE NAME block removed, own 'Watch the Videos' button to playlist (id PLHZIlV1jgweY, unverified). Claude attached addresses to the 14 link buttons that had none, fixed 'Emarati'. Returned as website-style2.
+- 22 Dec v3: titles, project titles and section labels in Title Case (acronyms kept: AI, UAE, RTA, DiSC, SDGs); body copy unified at 10pt / 13.5 leading (was 12, 11, 10, 9.5). Captions 9.5 and cover unchanged.
