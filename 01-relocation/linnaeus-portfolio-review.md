@@ -21,3 +21,14 @@ because Linnaeus scores "a variety of design and art approaches" and art current
 - p8: RTA highlight box replaced with heading "CALLIGRAPHY, PATTERN AND PERSONAL ART" and a bracketed placeholder for her text; caption placeholders.
 - p7: "WE-DO" changed to "WE DO" twice, matching the credit lines.
 - Not touched, waiting on Sara: "300+ books", the FDF / MoFA client name, the films credit.
+
+## Restyled to match sarahradwan.me, 22 Dec 2026 (IDML returned to Sara, not committed)
+Website system, read from the live CSS: Playfair Display headings (regular, tight tracking), DM Sans text,
+cream #F7F4EF, near-black #111111, terracotta #C4622D, sand lines #E9E3DA, small uppercase terracotta
+kickers (DM Sans SemiBold, wide tracking), key phrase in terracotta italic.
+- All text was Arial. Body now DM Sans; 22 headings and numbers now Playfair Display.
+- 8 titles with a colon: part after the colon in terracotta italic (site signature).
+- 38 section labels: DM Sans SemiBold 8.5pt, tracking 200.
+- Swatches recoloured: red BB3D2A to terracotta, cream, black, grey lines warmed.
+- Not rendered here (no InDesign). Sara to check for overset text and missing fonts.
+- "300+ books and publications" matches the website's own stat, so p8 is consistent with the site.
